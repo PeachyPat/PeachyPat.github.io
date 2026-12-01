@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-palette="retro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self';" />
+  <title>Patrick Uwechue | Cybersecurity Risk, Audit &amp; Labs (PeachyPat)</title>
+  <meta name="description" content="Patrick Uwechue (PeachyPat) — cybersecurity risk, IT audit, compliance frameworks, Python utilities, and hands-on security labs." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="./js/theme-init.js"></script>
+  <link rel="stylesheet" href="./css/styles.css" />
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" width="0" height="0" aria-hidden="true">
+    <symbol id="i-terminal" viewBox="0 0 1024 1024"><path d="M938.688 128c23.552 0 42.624 19.072 42.624 42.688v682.624a42.688 42.688 0 0 1-42.624 42.688H85.312a42.688 42.688 0 0 1-42.624-42.688V170.688c0-23.616 19.072-42.688 42.624-42.688h853.376zM896 213.312H128v597.376h768V213.312zM810.688 640v85.312h-256V640h256zM266.752 331.008l165.952 165.952a21.312 21.312 0 0 1 3.072 26.24l-3.072 3.84-165.952 165.952-60.288-60.288L327.04 512 206.464 391.296l60.288-60.288z" fill="currentColor" /></symbol>
+    <symbol id="i-cloud" viewBox="0 0 1024 1024"><g fill="currentColor"><path d="M704 446H320c-4.4 0-8 3.6-8 8v402c0 4.4 3.6 8 8 8h384c4.4 0 8-3.6 8-8V454c0-4.4-3.6-8-8-8zm-328 64h272v117H376V510zm272 290H376V683h272v117z"/><path d="M424 748a32 32 0 1 0 64 0 32 32 0 1 0-64 0zm0-178a32 32 0 1 0 64 0 32 32 0 1 0-64 0z"/><path d="M811.4 368.9C765.6 248 648.9 162 512.2 162S258.8 247.9 213 368.8C126.9 391.5 63.5 470.2 64 563.6 64.6 668 145.6 752.9 247.6 762c4.7.4 8.7-3.3 8.7-8v-60.4c0-4-3-7.4-7-7.9-27-3.4-52.5-15.2-72.1-34.5-24-23.5-37.2-55.1-37.2-88.6 0-28 9.1-54.4 26.2-76.4 16.7-21.4 40.2-36.9 66.1-43.7l37.9-10 13.9-36.7c8.6-22.8 20.6-44.2 35.7-63.5 14.9-19.2 32.6-36 52.4-50 41.1-28.9 89.5-44.2 140-44.2s98.9 15.3 140 44.3c19.9 14 37.5 30.8 52.4 50 15.1 19.3 27.1 40.7 35.7 63.5l13.8 36.6 37.8 10c54.2 14.4 92.1 63.7 92.1 120 0 33.6-13.2 65.1-37.2 88.6-19.5 19.2-44.9 31.1-71.9 34.5-4 .5-6.9 3.9-6.9 7.9V754c0 4.7 4.1 8.4 8.8 8 101.7-9.2 182.5-94 183.2-198.2.6-93.4-62.7-172.1-148.6-194.9z"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none"><path d="M9.5 12.4L10.9286 14L14.5 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 10.4167C3 7.21907 3 5.62028 3.37752 5.08241C3.75503 4.54454 5.25832 4.02996 8.26491 3.00079L8.83772 2.80472C10.405 2.26824 11.1886 2 12 2C12.8114 2 13.595 2.26824 15.1623 2.80472L15.7351 3.00079C18.7417 4.02996 20.245 4.54454 20.6225 5.08241C21 5.62028 21 7.21907 21 10.4167C21 10.8996 21 11.4234 21 11.9914C21 14.4963 20.1632 16.4284 19 17.9041M3.19284 14C4.05026 18.2984 7.57641 20.5129 9.89856 21.5273C10.62 21.8424 10.9807 22 12 22C13.0193 22 13.38 21.8424 14.1014 21.5273C14.6796 21.2747 15.3324 20.9478 16 20.5328" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 1024 1024"><path d="M725.312 42.688c23.616 0 42.688 19.072 42.688 42.624V128h85.312c23.616 0 42.688 19.072 42.688 42.688v768a42.688 42.688 0 0 1-42.688 42.624H170.688A42.688 42.688 0 0 1 128 938.688v-768C128 147.072 147.072 128 170.688 128H256v-42.688c0-23.552 19.072-42.624 42.688-42.624h426.624zM768 297.408H256V213.312h-42.688V896h597.376V213.312H768v84.096zM682.688 128H341.312v85.312h341.376V128z" fill="currentColor" /></symbol>
+    <symbol id="i-server" viewBox="0 0 24 24"><g fill="none"><path d="M14 21H5C4.06812 21 3.60218 21 3.23463 20.8478C2.74458 20.6448 2.35523 20.2554 2.15224 19.7654C2 19.3978 2 18.9319 2 18C2 17.0681 2 16.6022 2.15224 16.2346C2.35523 15.7446 2.74458 15.3552 3.23463 15.1522C3.60218 15 4.06812 15 5 15H19C19.9319 15 20.3978 15 20.7654 15.1522C21.2554 15.3552 21.6448 15.7446 21.8478 16.2346C22 16.6022 22 17.0681 22 18C22 18.9319 22 19.3978 21.8478 19.7654C21.6448 20.2554 21.2554 20.6448 20.7654 20.8478C20.3978 21 19.9319 21 19 21H18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M2 12C2 11.0681 2 10.6022 2.15224 10.2346C2.35523 9.74458 2.74458 9.35523 3.23463 9.15224C3.60218 9 4.06812 9 5 9H19C19.9319 9 20.3978 9 20.7654 9.15224C21.2554 9.35523 21.6448 9.74458 21.8478 10.2346C22 10.6022 22 11.0681 22 12C22 12.9319 22 13.3978 21.8478 13.7654C21.6448 14.2554 21.2554 14.6448 20.7654 14.8478C20.3978 15 19.9319 15 19 15H5C4.06812 15 3.60218 15 3.23463 14.8478C2.74458 14.6448 2.35523 14.2554 2.15224 13.7654C2 13.3978 2 12.9319 2 12Z" stroke="currentColor" stroke-width="1.5"/><path d="M10 3H19C19.9319 3 20.3978 3 20.7654 3.15224C21.2554 3.35523 21.6448 3.74458 21.8478 4.23463C22 4.60218 22 5.06812 22 6C22 6.93188 22 7.39782 21.8478 7.76537C21.6448 8.25542 21.2554 8.64477 20.7654 8.84776C20.3978 9 19.9319 9 19 9H5C4.06812 9 3.60218 9 3.23463 8.84776C2.74458 8.64477 2.35523 8.25542 2.15224 7.76537C2 7.39782 2 6.93188 2 6C2 5.06812 2 4.60218 2.15224 4.23463C2.35523 3.74458 2.74458 3.35523 3.23463 3.15224C3.60218 3 4.06812 3 5 3H6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="5" cy="12" r="1" fill="currentColor"/><circle cx="5" cy="6" r="1" fill="currentColor"/><circle cx="5" cy="18" r="1" fill="currentColor"/></g></symbol>
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" fill-rule="evenodd" d="M8 1C4.133 1 1 4.13 1 7.993c0 3.09 2.006 5.71 4.787 6.635.35.064.478-.152.478-.337 0-.166-.006-.606-.01-1.19-1.947.423-2.357-.937-2.357-.937-.319-.808-.778-1.023-.778-1.023-.635-.434.048-.425.048-.425.703.05 1.073.72 1.073.72.624 1.07 1.638.76 2.037.582.063-.452.244-.76.444-.935-1.554-.176-3.188-.776-3.188-3.456 0-.763.273-1.388.72-1.876-.072-.177-.312-.888.07-1.85 0 0 .586-.189 1.924.716A6.711 6.711 0 018 4.381c.595.003 1.194.08 1.753.236 1.336-.905 1.923-.717 1.923-.717.382.963.142 1.674.07 1.85.448.49.72 1.114.72 1.877 0 2.686-1.638 3.278-3.197 3.45.251.216.475.643.475 1.296 0 .934-.009 1.688-.009 1.918 0 .187.127.404.482.336A6.996 6.996 0 0015 7.993 6.997 6.997 0 008 1z" clip-rule="evenodd"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M18.72 4H5.37A1.37 1.37 0 0 0 4 5.25v13.38c0 .75.61 1.37 1.37 1.37h13.35c.75 0 1.28-.62 1.28-1.37V5.25c0-.76-.53-1.25-1.28-1.25zM9 17.34H6.67V10.21H9v7.13zM7.89 9.13a1.23 1.23 0 1 1 0-2.46 1.23 1.23 0 0 1 0 2.46zm9.45 8.21H15v-3.9c0-.93-.33-1.57-1.16-1.57-.63 0-1 .42-1.17.83-.06.18-.09.37-.08.57v4.07h-2.3V10.2h2.3v1c.3-.56.88-.93 1.52-.93 1.51 0 2.2 1 2.2 3.13v4.01z" fill="currentColor"/></symbol>
+    <symbol id="i-external" viewBox="0 0 1920 1920"><path d="M1226.667 267c88.213 0 160 71.787 160 160v426.667H1280v-160H106.667v800C106.667 1523 130.56 1547 160 1547h1066.667c29.44 0 53.333-24 53.333-53.333v-213.334h106.667v213.334c0 88.213-71.787 160-160 160H160c-88.213 0-160-71.787-160-160V427c0-88.213 71.787-160 160-160Zm357.706 442.293 320 320c20.8 20.8 20.8 54.614 0 75.414l-320 320-75.413-75.414 228.907-228.906H906.613V1013.72h831.254L1508.96 784.707l75.413-75.414Zm-357.706-335.626H160c-29.44 0-53.333 24-53.333 53.333v160H1280V427c0-29.333-23.893-53.333-53.333-53.333Z" fill="currentColor" fill-rule="evenodd"/></symbol>
+    <symbol id="i-peach" viewBox="0 0 36 36"><path fill="#5C913B" d="M1.062 5.125s4.875-5 10-5C17.188.125 19 5.062 19 5.062s.625-4 5-4s6.938 3.125 6.938 3.125s-3.562 2.125-4.625 2.562c-2.801 1.153-11.375 3.562-15.375 2.562S1.062 5.125 1.062 5.125z"/><path fill="#FF886C" d="M18 6s1.042-.896 6-.896c6.542 0 12 4.812 12 12.927c0 11.531-14.958 17.881-14.958 17.881S1 34.833 1 17.977C1 8.018 7.75 5 12 5c4.958 0 6 1 6 1z"/><path fill="#77B255" d="M1.062 5.125s4.875-5 10-5C17.188.125 19 5.062 19 5.062s-4.062 5.25-8.062 4.25s-9.876-4.187-9.876-4.187z"/><path fill="#DD2E44" d="M22.999 30a1 1 0 0 1-.831-1.555C22.183 28.423 24 25.538 24 19c0-6.445-4.578-10.182-4.625-10.219a1 1 0 1 1 1.25-1.561C20.844 7.395 26 11.604 26 19c0 7.22-2.079 10.422-2.168 10.555a.998.998 0 0 1-.833.445z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Patrick Uwechue — PeachyPat Labs home">
+        <svg class="icon" aria-hidden="true"><use href="#i-peach" /></svg>
+        <span>Patrick Uwechue</span>
+        <span class="brand-sub">@PeachyPat</span>
+      </a>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#hero" data-nav-section="hero">Home</a></li>
+          <li><a class="nav-link" href="#projects" data-nav-section="projects">Work</a></li>
+          <li><a class="nav-link" href="#skills" data-nav-section="skills">Skills</a></li>
+          <li><a class="nav-link" href="#about" data-nav-section="about">About</a></li>
+          <li><a class="nav-link" href="#contact" data-nav-section="contact">Contact</a></li>
+        </ul>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch between dark and light theme">Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="container hero-split">
+        <div>
+          <p class="eyebrow">PATRICK UWECHUE &middot; PEACHYPAT LABS</p>
+          <h1 id="hero-heading" class="hero-title">Practical security and structured risk, by <span>Patrick Uwechue</span></h1>
+          <p class="hero-bio">I test controls and assess risk across financial services, healthcare, and public-sector environments. Published under my GitHub handle <code>PeachyPat</code>, this hub collects the tools, labs, and notes I build along the way.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">See the work</a>
+            <a class="btn btn-secondary" href="#about">Resume &amp; background</a>
+          </div>
+        </div>
+        <aside class="hero-badge-card" aria-label="PeachyPat Labs emblem">
+          <div class="hero-badge-inner">
+            <div class="hero-badge-ring" aria-hidden="true">
+              <div class="hero-badge-mark"><svg class="hero-badge-icon" aria-hidden="true"><use href="#i-peach" /></svg></div>
+            </div>
+            <p class="hero-badge-caption">PEACHYPAT // LABS</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-head-row">
+          <div>
+            <p class="eyebrow">SELECTED WORK</p>
+            <h2 id="projects-heading" class="section-title section-title-compact">Projects, Labs &amp; Notes</h2>
+          </div>
+          <p class="section-subnote">Filter items by category without reloading the page.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects, labs, and notes by category">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-pill" data-filter="projects" aria-pressed="false">Projects</button>
+          <button type="button" class="filter-pill" data-filter="labs" aria-pressed="false">Labs</button>
+          <button type="button" class="filter-pill" data-filter="writing" aria-pressed="false">Writing</button>
+          <button type="button" class="filter-pill" data-filter="links" aria-pressed="false">Links</button>
+        </div>
+
+        <div class="cards-grid" id="work-cards-grid">
+          <article class="work-card" data-category="projects">
+            <div class="work-card-banner" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-terminal" /></svg></div>
+            <div class="work-card-body">
+              <div class="tag-row"><span class="tag-chip">Python</span><span class="tag-chip">Audit &amp; Evidence</span></div>
+              <h3 class="work-card-title">Evidence Parsing &amp; Audit Helpers</h3>
+              <p class="work-card-text">Python scripts and structured workflows built to parse data, organize assessment evidence, and streamline documentation and reporting.</p>
+              <a class="card-action" href="https://github.com/PeachyPat" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="labs">
+            <div class="work-card-banner" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-cloud" /></svg></div>
+            <div class="work-card-body">
+              <div class="tag-row"><span class="tag-chip">Active Directory</span><span class="tag-chip">Cloud &amp; Windows</span></div>
+              <h3 class="work-card-title">Directory, Cloud &amp; Control Labs</h3>
+              <p class="work-card-text">Hands-on lab notes covering Windows Server, Active Directory, SQL Server, AWS/Azure, and access, logging, incident, and patch controls.</p>
+              <a class="card-action" href="https://github.com/PeachyPat" target="_blank" rel="noopener noreferrer">Explore Lab Notes &rarr;</a>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="writing">
+            <div class="work-card-banner" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg></div>
+            <div class="work-card-body">
+              <div class="tag-row"><span class="tag-chip">GRC &amp; Frameworks</span><span class="tag-chip">Healthcare</span></div>
+              <h3 class="work-card-title">Compliance &amp; Risk Alignment Notes</h3>
+              <p class="work-card-text">Structured breakdowns aligning control testing with HIPAA, HITRUST, SOC 2, ISO/IEC 27001, NIST SP 800-53, PCI-DSS, NYDFS Part 500, and SWIFT CSP.</p>
+              <a class="card-action" href="#skills">See Frameworks &rarr;</a>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="projects">
+            <div class="work-card-banner" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-server" /></svg></div>
+            <div class="work-card-body">
+              <div class="tag-row"><span class="tag-chip">Static HTML</span><span class="tag-chip">Multi-Site System</span></div>
+              <h3 class="work-card-title">Multi-Site Static Architecture</h3>
+              <p class="work-card-text">Zero-build HTML, CSS, and vanilla JS workflow deployed on GitHub Pages built to connect cleanly with <code>patrickuwechue.com</code> and future projects.</p>
+              <a class="card-action" href="#about">View Background &rarr;</a>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="labs">
+            <div class="work-card-banner" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-clipboard" /></svg></div>
+            <div class="work-card-body">
+              <div class="tag-row"><span class="tag-chip">Social Engineering</span><span class="tag-chip">Awareness</span></div>
+              <h3 class="work-card-title">Phishing, Vishing &amp; Physical Testing</h3>
+              <p class="work-card-text">Insights from running simulated phishing, vishing, and physical assessments to spot behavioral gaps and shape focused security awareness.</p>
+              <a class="card-action" href="#about">Read Experience &rarr;</a>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="links">
+            <div class="work-card-banner" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg></div>
+            <div class="work-card-body">
+              <div class="tag-row"><span class="tag-chip">patrickuwechue.com</span><span class="tag-chip">LinkedIn</span></div>
+              <h3 class="work-card-title">Main Portfolio &amp; LinkedIn</h3>
+              <p class="work-card-text">Visit my primary portfolio at <code>patrickuwechue.com</code>, connect on LinkedIn, or grab the PDF resume directly below.</p>
+              <a class="card-action" href="https://patrickuwechue.com" target="_blank" rel="noopener noreferrer">Visit patrickuwechue.com &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-head-row skills-head-row">
+          <div>
+            <p class="eyebrow">CAPABILITIES &amp; TRACKS</p>
+            <h2 id="skills-heading" class="section-title section-title-compact">Skills &amp; Know-Hows</h2>
+          </div>
+          
+        </div>
+
+        <div class="skills-bento">
+<article class="skills-card">
+            <h3 class="skills-card-title">Core Domain Focus</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item" data-level="primary">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Risk &amp; Compliance Audits</span><span class="skill-bar-level">Primary</span></div>
+                <div class="skill-bar-track" role="progressbar" aria-label="Risk and Compliance Audits" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div class="skill-bar-fill" style="--level:90%"></div></div>
+              </div>
+              <div class="skill-bar-item" data-level="primary">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Windows Server, AD &amp; Infra Reviews</span><span class="skill-bar-level">Primary</span></div>
+                <div class="skill-bar-track" role="progressbar" aria-label="Windows Server, Active Directory and Infrastructure Reviews" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div class="skill-bar-fill" style="--level:85%"></div></div>
+              </div>
+              <div class="skill-bar-item" data-level="active">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Cloud &amp; Security Tooling</span><span class="skill-bar-level">Active</span></div>
+                <div class="skill-bar-track" role="progressbar" aria-label="Cloud and Security Tooling" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"><div class="skill-bar-fill" style="--level:75%"></div></div>
+              </div>
+              <div class="skill-bar-item" data-level="growing">
+                <div class="skill-bar-meta"><span class="skill-bar-name">Python Evidence &amp; Utility Scripts</span><span class="skill-bar-level">Growing</span></div>
+                <div class="skill-bar-track" role="progressbar" aria-label="Python Evidence and Utility Scripts" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"><div class="skill-bar-fill" style="--level:65%"></div></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="skills-card">
+            <h3 class="skills-card-title">Frameworks &amp; Standards</h3>
+            <div class="skill-pill-group">
+              <span class="skill-pill">HIPAA</span><span class="skill-pill">HITRUST</span><span class="skill-pill">SOC 2</span><span class="skill-pill">ISO/IEC 27001</span><span class="skill-pill">NIST SP 800-53</span><span class="skill-pill">PCI-DSS</span><span class="skill-pill">NYDFS Part 500</span><span class="skill-pill">SWIFT CSP</span>
+            </div>
+          </article>
+
+          <article class="skills-card">
+            <h3 class="skills-card-title">Tools, Systems &amp; Scripting</h3>
+            <div class="skill-pill-group">
+              <span class="skill-pill">Python Scripting</span><span class="skill-pill">Windows Server &amp; AD</span><span class="skill-pill">Linux &amp; VMware</span><span class="skill-pill">Cisco Networking &amp; MSSQL</span><span class="skill-pill">AWS, Azure &amp; M365</span><span class="skill-pill">Nessus, Nmap &amp; Wireshark</span><span class="skill-pill">ScoutSuite, PurpleKnight &amp; Prowler</span><span class="skill-pill">SharpHound, AD-LDAP-Enum &amp; Export Pro</span><span class="skill-pill">CrowdStrike, Splunk &amp; Sentinel</span><span class="skill-pill">Claude &amp; ChatGPT Workflows</span>
+            </div>
+          </article>
+
+          <article class="skills-card">
+            <h3 class="skills-card-title">Health, Safety &amp; Growth</h3>
+            <div class="skill-pill-group">
+              <span class="skill-pill">CPR &amp; BLS Certified</span><span class="skill-pill">Clinical Care &amp; Med-Pass</span><span class="skill-pill">Youth Safety &amp; Program Ops</span><span class="skill-pill">CISA Study Track</span><span class="skill-pill">Resume Site Revamp &amp; LLC Plan</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <p class="eyebrow">BACKGROUND &amp; MILESTONES</p>
+        <h2 id="about-heading" class="section-title">About &amp; resume</h2>
+        <div class="about-grid">
+          <div>
+            <h3>Experience</h3>
+            <div class="role">
+              <p class="role-head">Cybersecurity Consulting Staff, Crowe LLP</p>
+              <p class="role-date">June 2024 to present</p>
+              <p>Technical security audits across Windows Server, Active Directory, networks, and SQL Server. Risk and compliance assessments, social engineering tests, and remediation advice for leadership.</p>
+            </div>
+            <div class="role">
+              <p class="role-head">Cybersecurity Consulting Intern, Crowe LLP</p>
+              <p class="role-date">June to Aug 2023</p>
+              <p>Supported IT security audits and policy reviews for financial sector clients.</p>
+            </div>
+          </div>
+          <div class="stack">
+            <h3>Education</h3>
+            <p><strong>B.S., Cybersecurity &amp; Health Sciences</strong>, Utica University, Dec 2023. Minor in Psychology.</p>
+            <div class="actions actions-spaced">
+              <a class="btn btn-primary" href="./assets/resume.pdf" download="Patrick-Uwechue-Resume.pdf">Download resume (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <p class="eyebrow">CONNECT</p>
+        <h2 id="contact-heading" class="section-title">Get in touch</h2>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/patrick-uwechue" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin" /></svg> LinkedIn</a>
+          <a class="btn btn-secondary" href="https://github.com/PeachyPat" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github" /></svg> GitHub (@PeachyPat)</a>
+          <a class="btn btn-secondary" href="https://patrickuwechue.com" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-external" /></svg> patrickuwechue.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Patrick Uwechue &middot; PeachyPat Labs</p>
+      <div class="swatches" role="group" aria-label="Preview color palette">
+        <button type="button" class="swatch" data-palette="ember" aria-label="Ember palette" aria-pressed="false"></button>
+        <button type="button" class="swatch" data-palette="amber" aria-label="Amber palette" aria-pressed="false"></button>
+        <button type="button" class="swatch" data-palette="forest" aria-label="Forest palette" aria-pressed="false"></button>
+        <button type="button" class="swatch" data-palette="retro" aria-label="Retro palette" aria-pressed="true"></button>
+      </div>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
