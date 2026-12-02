@@ -7,3 +7,5 @@ Static portfolio and lab hub for **PeachyPat Labs** (`https://peachypat.github.i
 * `css/styles.css` — Theme variables (`dark` / `light`), color palettes (`ember`, `amber`, `forest`, `retro`), competency bar tiers, and responsive layout
 * `js/theme-init.js` & `js/main.js` — Early theme/palette initialization and interactive UI behavior
 * `assets/` — Favicon, resume PDF, and SVG assets (`.nojekyll` included at root for static GitHub Pages serving)
+
+ 
